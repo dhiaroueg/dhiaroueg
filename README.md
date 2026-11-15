@@ -7,8 +7,23 @@
 <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/about.svg?v=1" width="100%" alt="About" />
 <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/about.svg?v=1" width="100%" alt="About Dhia: third-year Computer Engineering student at ENIS, 1st at TEC.Week 3.0, 2nd at Talan Summer Camp 2026" />
 
+<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/focus.svg?v=1" width="100%" alt="Focus: agentic AI and GenAI, data engineering, quantum machine learning" />
+
 <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/stack.svg?v=1" width="100%" alt="Skills and stack" />
 <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/skills.svg?v=1" width="100%" alt="Agents and GenAI, machine learning, backend and data, delivery and edge" />
+
+<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/motion.svg?v=1" width="100%" alt="Engineering in motion" />
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/agents-crew.svg?v=1" width="49%" alt="Animated multi-agent system: a LangGraph orchestrator dispatching tasks to five agents" />
+  <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/mlops-loop.svg?v=1" width="49%" alt="Animated MLOps loop from data to monitoring" />
+</p>
+
+<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/data-engineering.svg?v=1" width="100%" alt="Data engineering" />
+<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/data-lineage.svg?v=1" width="100%" alt="Animated data lineage from sources to an auditable report" />
+
+<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/quantum.svg?v=1" width="100%" alt="Quantum ML" />
+<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/quantum-ml.svg?v=1" width="100%" alt="Animated Bloch sphere decoherence and a noisy quantum circuit" />
 
 <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/work.svg?v=1" width="100%" alt="Selected work" />
 
