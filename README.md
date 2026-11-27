@@ -5,12 +5,12 @@
 </div>
 
 <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/about.svg?v=1" width="100%" alt="About" />
-<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/about.svg?v=1" width="100%" alt="About Dhia: third-year Computer Engineering student at ENIS, 1st at TEC.Week 3.0, 2nd at Talan Summer Camp 2026" />
+<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/about.svg?v=2" width="100%" alt="About Dhia: third-year Computer Engineering student at ENIS, 1st at TEC.Week 3.0, 2nd at Talan Summer Camp 2026" />
 
-<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/focus.svg?v=1" width="100%" alt="Focus: agentic AI and GenAI, data engineering, quantum machine learning" />
+<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/focus.svg?v=2" width="100%" alt="Focus: agentic AI and GenAI, data engineering, quantum machine learning" />
 
 <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/stack.svg?v=1" width="100%" alt="Skills and stack" />
-<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/skills.svg?v=1" width="100%" alt="Agents and GenAI, machine learning, backend and data, delivery and edge" />
+<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/skills.svg?v=2" width="100%" alt="Agents and GenAI, machine learning, backend and data, delivery and edge" />
 
 <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/motion.svg?v=1" width="100%" alt="Engineering in motion" />
 
@@ -28,6 +28,7 @@
 <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/work.svg?v=1" width="100%" alt="Selected work" />
 
 <p align="center">
+  <a href="https://github.com/dhiaroueg/DataPilot-AI"><img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/cards/09-datapilot.svg?v=2" width="49%" alt="DataPilot AI, agentic Text-to-SQL analytics assistant" /></a>
   <a href="https://github.com/dhiaroueg/AgriGuide_Project"><img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/cards/01-agrimind.svg?v=1" width="49%" alt="AgriMent" /></a>
   <a href="https://github.com/mohemed-amine-gharbi/PFA_AGENTIC_REFACTORING"><img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/cards/02-sdap.svg?v=1" width="49%" alt="Software Development Assistant" /></a>
   <a href="https://github.com/dhiaroueg/AutoQML-Noise"><img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/cards/03-autoqml.svg?v=1" width="49%" alt="AutoQML-Noise" /></a>
@@ -35,7 +36,6 @@
   <a href="https://github.com/dhiaroueg/brain_tumor"><img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/cards/05-brain-tumor.svg?v=1" width="49%" alt="Brain Tumor Analysis" /></a>
   <a href="https://github.com/dhiaroueg/projet_ml_retail"><img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/cards/06-churn.svg?v=1" width="49%" alt="Customer Churn Prediction" /></a>
   <a href="https://github.com/dhiaroueg/Edge-AI-Weather-"><img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/cards/07-edge-weather.svg?v=1" width="49%" alt="Smart Weather Station, Edge AI" /></a>
-  <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/cards/08-youtube.svg?v=1" width="49%" alt="YouTube Data Analysis" />
 </p>
 
 <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/recognition.svg?v=1" width="100%" alt="Recognition" />
@@ -49,7 +49,7 @@
 </p>
 
 <img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/sections/contact.svg?v=1" width="100%" alt="Contact" />
-<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/contact-cta.svg?v=1" width="100%" alt="Open to AI engineering internships" />
+<img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/contact-cta.svg?v=2" width="100%" alt="Open to AI and data internships" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dhia-rouag-a8105135a/"><img src="https://raw.githubusercontent.com/dhiaroueg/dhiaroueg/main/assets/contact-linkedin.svg?v=1" height="64" alt="LinkedIn" /></a>
